@@ -1,0 +1,17 @@
+{
+  "name": "tde-padroes-notificacoes",
+  "version": "1.0.0",
+  "description": "TDE de Padroes de Projeto: prototipo de notificacoes com Observer e Strategy.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "observer",
+    "strategy",
+    "design-patterns",
+    "javascript"
+  ],
+  "author": "Christian Samuel Sampaio Marinho",
+  "license": "MIT"
+}

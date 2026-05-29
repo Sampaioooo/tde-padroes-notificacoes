@@ -1,0 +1,13 @@
+
+> tde-padroes-notificacoes@1.0.0 start
+> node src/index.js
+
+Resultado das notificacoes:
+[EMAIL] Para: maria@email.com | Venda realizada para Maria Silva no valor de R$ 250.50.
+[SMS] Para: (99) 99999-9999 | Venda realizada para Maria Silva no valor de R$ 250.50.
+[LOG] Venda 1001 registrada no sistema | Venda realizada para Maria Silva no valor de R$ 250.50.
+
+Alterando estrategia em tempo de execucao:
+[EMAIL] Para: joao@email.com | Venda realizada para Joao Santos no valor de R$ 499.90.
+[EMAIL] Para: joao@email.com | Venda realizada para Joao Santos no valor de R$ 499.90.
+[LOG] Venda 1002 registrada no sistema | Venda realizada para Joao Santos no valor de R$ 499.90.
